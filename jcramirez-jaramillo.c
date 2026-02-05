@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-	printf("CEP146-NCC students rock.\n");
+	printf("Students with ctyler are cool and awesome.\n");
 }
 
 
